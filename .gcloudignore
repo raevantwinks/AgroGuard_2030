@@ -1,0 +1,7 @@
+.gcloudignore
+.git
+.gitignore
+node_modules/
+google-cloud-sdk/
+gcloud.zip
+.next/
